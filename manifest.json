@@ -1,0 +1,14 @@
+{
+    "versions":  [
+                     {
+                         "id":  "ChaosSMP客户端",
+                         "name":  "ChaosSMP 5.6 正式版",
+                         "mcVersion":  "1.21.11",
+                         "loader":  "Fabric 0.19.5",
+                         "description":  "混沌 SMP 5.6 正式版",
+                         "url":  "https://github.com/Landise2026/client/releases/download/v1/ChaosSMP-5.6.zip",
+                         "size":  1825564857,
+                         "sha1":  "fdf483d6de77963d405b22b6b57688d5311d3b47"
+                     }
+                 ]
+}
